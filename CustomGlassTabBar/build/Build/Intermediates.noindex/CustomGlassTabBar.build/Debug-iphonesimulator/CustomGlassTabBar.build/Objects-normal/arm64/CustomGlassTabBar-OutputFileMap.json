@@ -1,0 +1,59 @@
+{
+  "" : {
+    "diagnostics" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomGlassTabBar-primary.dia",
+    "emit-module-dependencies" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomGlassTabBar-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomGlassTabBar-primary-emit-module.dia",
+    "pch" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomGlassTabBar-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomGlassTabBar-primary.swiftdeps"
+  },
+  "/Users/arielargevany/Downloads/CustomGlassTabBar/CustomGlassTabBar/ContentView.swift" : {
+    "const-values" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/arielargevany/Downloads/CustomGlassTabBar/CustomGlassTabBar/CustomGlassTabBarApp.swift" : {
+    "const-values" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomGlassTabBarApp.swiftconstvalues",
+    "dependencies" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomGlassTabBarApp.d",
+    "diagnostics" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomGlassTabBarApp.dia",
+    "index-unit-output-path" : "/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomGlassTabBarApp.o",
+    "llvm-bc" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomGlassTabBarApp.bc",
+    "object" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomGlassTabBarApp.o",
+    "swift-dependencies" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomGlassTabBarApp.swiftdeps",
+    "swiftmodule" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomGlassTabBarApp~partial.swiftmodule"
+  },
+  "/Users/arielargevany/Downloads/CustomGlassTabBar/CustomGlassTabBar/Helpers/CustomTabBar.swift" : {
+    "const-values" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomTabBar.swiftconstvalues",
+    "dependencies" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomTabBar.d",
+    "diagnostics" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomTabBar.dia",
+    "index-unit-output-path" : "/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomTabBar.o",
+    "llvm-bc" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomTabBar.bc",
+    "object" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomTabBar.o",
+    "swift-dependencies" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomTabBar.swiftdeps",
+    "swiftmodule" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomTabBar~partial.swiftmodule"
+  },
+  "/Users/arielargevany/Downloads/CustomGlassTabBar/CustomGlassTabBar/Helpers/CustomTabBar2.swift" : {
+    "const-values" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomTabBar2.swiftconstvalues",
+    "dependencies" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomTabBar2.d",
+    "diagnostics" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomTabBar2.dia",
+    "index-unit-output-path" : "/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomTabBar2.o",
+    "llvm-bc" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomTabBar2.bc",
+    "object" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomTabBar2.o",
+    "swift-dependencies" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomTabBar2.swiftdeps",
+    "swiftmodule" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/CustomTabBar2~partial.swiftmodule"
+  },
+  "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/arielargevany/Downloads/CustomGlassTabBar/build/Build/Intermediates.noindex/CustomGlassTabBar.build/Debug-iphonesimulator/CustomGlassTabBar.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  }
+}
